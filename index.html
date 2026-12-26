@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas long distance</title>
+<meta name="description" content="Decorate one tree, cook one dinner and open presents together, wherever everyone is.">
+<meta property="og:title" content="Christmas long distance"><meta property="og:description" content="Decorate one tree, cook one dinner and open presents together, wherever everyone is."><meta property="og:image" content="cover.png">
+<meta name="theme-color" content="#a81d12"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
+<style>
+@font-face{font-family:"Pinyon Script";src:url(pinyon-script.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--cream:#f2e6cc;--red:#a81d12;--deep:#5e0d07;--pine:#1f4a33;--teal:#3f7663;--ink:#2a1712;--soft:#6b5145;--line:#d6c4a0;--rib:clamp(6px,2.5vw,34px);--fg:var(--cream);--btn:var(--cream);--btnfg:var(--ink)}
+body.cream{--fg:var(--ink);--btn:var(--pine);--btnfg:var(--cream)}
+@font-face{font-family:"Inter Tight";src:url(inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}html{-webkit-text-size-adjust:100%}button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation}@media(hover:none){button:hover{filter:none}}
+body{margin:0;background:var(--red);color:var(--fg);font:500 16px/1.5 "Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2{font:800 clamp(34px,6.6vw,64px)/.95 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.045em;word-spacing:.1em;text-transform:uppercase;margin:0;text-wrap:balance}
+h2{padding-top:.22em}h2::first-letter{font:400 1.75em/.5 "Pinyon Script","Snell Roundhand",cursive;letter-spacing:-.04em;text-shadow:0 0 1px currentColor,.4px 0 0 currentColor}
+h3{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin:0 0 10px}p{margin:0 0 12px;max-width:62ch}
+[hidden]{display:none!important}
+main{position:relative;max-width:1240px;margin:auto;min-height:100%;padding:20px calc(var(--rib) + clamp(10px,2.4vw,34px)) 150px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:44px;padding:9px 18px;border:0;border-radius:3px;background:var(--btn);color:var(--btnfg);font-weight:800;letter-spacing:-.01em;cursor:pointer}
+button:hover{filter:brightness(1.12)}
+.go{background:var(--pine);color:var(--cream)}
+.line{background:none;border:1.5px solid currentColor;color:inherit}.line:hover{background:#0001}
+.txt{background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;padding-inline:6px;font-weight:400}.txt:hover{background:none}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--pine)}
+.card{background:#faf2df;color:var(--ink);border-radius:3px;padding:clamp(16px,2.6vw,28px);box-shadow:0 2px 0 #0002,0 10px 22px #2a171233}.cream .card{border:2px solid var(--pine);box-shadow:none}.card,dialog{--btn:var(--cream);--btnfg:var(--ink)}
+label{display:block;font-weight:700;margin:0 0 14px}label small,.hint{font-weight:400;color:var(--soft);font-size:14px}
+input:not([type=checkbox],[type=color],[type=file]),textarea,select{display:block;width:100%;min-height:46px;margin-top:5px;padding:9px 12px;border:1.5px solid #a08a69;border-radius:3px;background:#fffaf0;color:var(--ink);font-weight:400;font-size:16px}
+textarea{min-height:84px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.err{color:#a3130d;font-weight:700;min-height:1.5em;margin:8px 0 0}
+svg{display:block;max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#wall{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--red) url(red.webp) center/cover}
+.cream #wall{background:#f0e5cb url(cream.webp)}
+#wall svg{position:absolute;overflow:visible}.cream .sp,body:not(.cream) .rs{display:none}body.cream{background:#f0e5cb}@media(max-width:900px){body:has(#home[hidden]) :is(.sp,.rs){display:none}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="spark" fill="#eadcbd" d="M0-50Q5-6 46 0 5 6 0 50-5 6-46 0-5-6 0-50Z"/>
+<g id="fine" stroke="#b3261a" stroke-width="3" stroke-linecap="round"><path d="M0-46V46M-46 0H46"/><path stroke-width="2.2" d="M-24-26 24 26M24-26-24 26M-10-34 10 34M10-34-10 34"/></g>
+<path id="atom" d="M70 -350L19 -33L170 -150L34 -17L455 -95L38 2L190 62L19 33L-60 330L-19 33L-150 120L-34 17L-440 110L-37 -7L-170 -118L-14 -35Z" stroke-width="13" stroke-linejoin="round"/>
+</defs></svg>
+<div id="wall" aria-hidden="true"><svg class="sp" style="left:4%;top:9%;width:74px;transform:rotate(0deg)" viewBox="-50 -50 100 100"><use href="#spark"/></svg><svg class="sp" style="left:86%;top:12%;width:46px;transform:rotate(14deg)" viewBox="-50 -50 100 100"><use href="#spark"/></svg><svg class="sp" style="left:91%;top:64%;width:58px;transform:rotate(0deg)" viewBox="-50 -50 100 100"><use href="#spark"/></svg><svg class="sp" style="left:6%;top:74%;width:38px;transform:rotate(20deg)" viewBox="-50 -50 100 100"><use href="#spark"/></svg><svg class="sp" style="left:70%;top:88%;width:44px;transform:rotate(-12deg)" viewBox="-50 -50 100 100"><use href="#spark"/></svg><svg class="rs" style="left:3%;top:8%;width:34px" viewBox="-50 -50 100 100"><use href="#fine"/></svg><svg class="rs" style="left:94%;top:16%;width:34px" viewBox="-50 -50 100 100"><use href="#fine"/></svg><svg class="rs" style="left:2%;top:44%;width:30px" viewBox="-50 -50 100 100"><use href="#fine"/></svg><svg class="rs" style="left:95%;top:56%;width:38px" viewBox="-50 -50 100 100"><use href="#fine"/></svg><svg class="rs" style="left:4%;top:82%;width:38px" viewBox="-50 -50 100 100"><use href="#fine"/></svg><svg class="rs" style="left:92%;top:88%;width:28px" viewBox="-50 -50 100 100"><use href="#fine"/></svg></div>
+
+<main>
+<style>
+#home header{position:relative;text-align:center;min-height:calc(100dvh - 40px);display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
+#home:not(.shut) header,#home.shut .rest{display:none}
+body:has(#home.shut:not([hidden])) main{padding-bottom:20px}
+#star{position:absolute;z-index:-1;left:50%;top:46%;width:min(1020px,118vw,128vh);transform:translate(-50%,-50%);overflow:visible;fill:var(--teal);stroke:var(--teal)}
+#home h1{font-size:clamp(44px,min(15.2vw,25vh),196px);line-height:.8;letter-spacing:-.07em;white-space:nowrap;color:#efe1c3}
+#home h1 span{display:block}#home h1 i{font:400 1.62em/.4 "Pinyon Script","Snell Roundhand",cursive;letter-spacing:0;margin-right:-.13em;-webkit-text-stroke:.012em currentColor}
+#home h1 .sub{font-size:.68em;line-height:.9;margin-top:.12em;letter-spacing:-.06em;word-spacing:.1em}
+#home .lead{font-size:clamp(17px,2vw,20px);font-weight:600;margin:34px auto 0;max-width:34ch;text-wrap:balance}
+#open{font-size:21px;min-height:62px;padding:14px 36px;margin-top:24px}
+.rest>header{all:unset}.toprow{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.rest h2{margin-bottom:22px}#setup:focus{outline:0;box-shadow:none}
+#home:not(.shut) .rest{animation:fade .5s}@keyframes fade{from{opacity:0}}
+.back{display:inline-flex;align-items:center;gap:8px;padding-inline:14px 18px;color:var(--fg);background:none;border:2px solid currentColor}.back svg{width:18px;height:18px}
+.two{position:relative}.two>*{position:relative;z-index:1}
+.two>#pine{position:absolute;z-index:0;max-width:none;height:auto;overflow:visible;pointer-events:none;right:calc((100% - 100vw)/2);bottom:-34px;width:calc((100% - 22px)/2.55 + (100vw - 100%)/2 + 70px)}
+#mine:not(:empty){background:#faf2df;border:2px solid var(--pine);border-radius:3px;padding:18px}
+.two{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chips label{margin:0;font-weight:400;position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:44px;padding:6px 14px;border:1.5px solid #a08a69;border-radius:3px}
+.chips input:checked+span{background:var(--red);border-color:var(--red);color:var(--cream);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:700;padding:0}
+#code{text-transform:uppercase;font-size:28px;font-weight:700;text-align:center}
+.mine button{display:flex;justify-content:space-between;gap:10px;width:100%;margin-top:8px;text-align:left}
+.night{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:54px;text-align:center}
+.night svg{height:150px;margin:0 auto 12px}.night p{margin:auto}
+@media(max-width:760px){.two,.night{grid-template-columns:minmax(0,1fr)}.two{padding-bottom:86vw}.two>#pine{width:92vw;bottom:0}}
+@media(max-width:430px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="home" class="shut">
+<header>
+<svg id="star" viewBox="-460 -360 920 700" aria-hidden="true"><use href="#atom"/></svg>
+<h1><span><i>C</i>hristmas</span><span class="sub">long distance</span></h1>
+<p class="lead">Decorate one tree, cook one dinner and open presents together, wherever everyone is.</p>
+<button id="open">Click to celebrate</button>
+</header>
+<div class="rest" id="setup" tabindex="-1"><div class="toprow"><button class="back" id="cover"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3 5 10l7 7" fill="none" stroke="currentColor" stroke-width="3"/></svg>Back</button></div><h2>Plan the party</h2><div class="two"><svg id="pine" viewBox="-10 0 310 690" aria-hidden="true"></svg>
+<form class="card" id="make" autocomplete="off"><h3>Start a party</h3>
+<div class="pair"><label>Party name<input id="pname" maxlength="40" placeholder="Christmas at ours" required></label>
+<label>Your name<input id="hname" maxlength="20" required></label>
+<label>When everyone comes online<input id="when" type="datetime-local" required></label>
+<label>Most guests, you included<select id="max"></select></label></div>
+<fieldset><legend>Tonight's menu</legend><span class="hint">Pick up to 8. Every dish has 4 jobs, shared out between everyone.</span><div class="chips" id="menu"></div></fieldset>
+<label>A dish of your own <small>(optional)</small><input id="own" maxlength="28" placeholder="Grandma's tamales"></label>
+<button class="go">Make the party</button><p class="err" id="makeErr" role="alert"></p></form>
+<div><form class="card" id="join" autocomplete="off"><h3>Join a party</h3>
+<label>Party code<input id="code" maxlength="4" required></label>
+<label>Your name<input id="jname" maxlength="20" required></label>
+<button class="go">Come in</button><p class="err" id="joinErr" role="alert"></p></form>
+<div class="mine" id="mine" style="margin-top:22px"></div></div>
+</div>
+<div class="night">
+<div><svg viewBox="0 0 160 150" aria-hidden="true"><path fill="#5a2c14" d="M70 120h20v26H70z"/><path fill="#1f4a33" d="M80 8 118 58H104L134 96H118L146 128H14L42 96H26L56 58H42Z"/><path fill="#3f7663" d="M80 8 118 58H104L134 96H118L146 128H80Z"/><g fill="#fffaf0"><circle cx="70" cy="50" r="6"/><circle cx="98" cy="74" r="6"/><circle cx="60" cy="90" r="6"/><circle cx="112" cy="112" r="6"/><circle cx="46" cy="116" r="6"/></g><path fill="#b3261a" d="M80-4 84 6 95 7 87 14 90 25 80 19 70 25 73 14 65 7 76 6Z"/></svg><h3>The tree</h3><p>Everyone hangs up to eight decorations on the same tree, live.</p></div>
+<div><svg viewBox="0 0 160 150" aria-hidden="true"><path fill="#1f4a33" d="M28 62H132V118Q132 138 112 138H48Q28 138 28 118Z"/><path fill="#3f7663" d="M80 62H132V118Q132 138 112 138H80Z"/><path stroke="#1f4a33" stroke-width="9" fill="none" d="M28 80H14V96H28M132 80H146V96H132"/><path fill="#b3261a" d="M22 48H138V62H22ZM72 36H88V48H72Z"/><path stroke="#b3261a" stroke-width="5" stroke-linecap="round" fill="none" d="M56 26Q46 16 56 6M104 26Q94 16 104 6"/></svg><h3>The kitchen</h3><p>Chop, stir, pour and bake your share of the dinner.</p></div>
+<div><svg viewBox="0 0 160 150" aria-hidden="true"><path fill="#b3261a" d="M26 66H134V140H26Z"/><path fill="#8d1a10" d="M80 66H134V140H80Z"/><path fill="#c43a2a" d="M18 44H142V68H18Z"/><path fill="#1f4a33" d="M70 44H90V140H70Z"/><path fill="none" stroke="#1f4a33" stroke-width="9" d="M80 42Q36 38 48 16 64 6 80 42 96 6 112 16 124 38 80 42"/></svg><h3>The presents</h3><p>Draw a name, write them a card, then unwrap one at a time.</p></div>
+</div></div></section>
+
+<style>
+#party>header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:14px}
+#party>header b{font-size:18px;font-weight:800;letter-spacing:-.02em;flex:1;text-align:center;overflow-wrap:anywhere}
+@media(max-height:480px) and (orientation:landscape){#home h1{font-size:min(13vw,25vh);margin-top:6vh}#home .lead{margin-top:14px}#open{margin-top:12px;min-height:48px;padding-block:8px}main{padding-bottom:96px}#bar{padding-block:5px;grid-template-columns:minmax(0,1fr) auto}#bar li{font-size:12px}#tree{max-height:none}.box{width:44vh}}
+@media(max-width:560px){#party>header b{order:3;flex-basis:100%}}
+.head{text-align:center;margin-bottom:18px}.head p{margin:8px auto 0;font-size:17px}
+#bar{position:fixed;z-index:5;left:0;right:0;bottom:0;color:var(--cream);--btn:var(--cream);--btnfg:var(--ink);--fg:var(--cream);background:var(--pine);padding:10px max(16px,calc((100vw - 1100px)/2)) calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:center}
+#steps{display:flex;list-style:none;margin:0;padding:0;gap:6px}#steps li{flex:1;font-size:14px;border-top:5px solid #ffffff40;padding-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#steps li.on{border-color:var(--cream);font-weight:700}#steps li.was{border-color:#8fb59f}
+#bar .row{justify-content:flex-end}
+@media(max-width:640px){#bar{grid-template-columns:minmax(0,1fr)}#steps li{font-size:13px}#bar .row{justify-content:space-between}main{padding-bottom:180px}}
+dialog{border:0;border-radius:4px;padding:0;background:#faf2df;color:var(--ink);width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px)}dialog::backdrop{background:#3a0705cc}
+dialog .in{padding:22px}dialog .end{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:16px}
+.who{list-style:none;margin:0;padding:0}.who li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.who li span{flex:1;overflow-wrap:anywhere}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;background:#c9b5b2}.dot.on{background:#2c9a35}
+#toast{position:fixed;z-index:20;left:50%;bottom:150px;transform:translateX(-50%);width:max-content;max-width:min(520px,calc(100vw - 40px));background:#faf2df;color:var(--ink);padding:12px 18px;border-radius:3px;border:2px solid var(--pine);font-weight:700}
+</style>
+<section id="party" hidden>
+<header><button class="back" id="leave"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3 5 10l7 7" fill="none" stroke="currentColor" stroke-width="3"/></svg>Back</button><b id="ptitle"></b><button class="line" id="crowd"></button></header>
+<div id="stage"></div>
+</section>
+</main>
+<nav id="bar" hidden><ol id="steps"></ol><div class="row" id="ctl"></div></nav>
+<dialog id="dlg"><div class="in" id="dlgIn"></div></dialog>
+<div id="toast" role="status" hidden></div>
+
+<style>
+/* lobby */
+#count{font-size:clamp(50px,13vw,150px);font-weight:800;letter-spacing:-.05em;line-height:.95;font-variant-numeric:tabular-nums;text-align:center;margin:10px 0 4px}
+.mantel{background:var(--cream);height:22px;border-radius:2px;box-shadow:0 7px 0 #cdb98f,0 12px 0 var(--deep);margin-top:26px}
+.socks{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:18px 8px;padding:8px 8px 0;list-style:none;margin:0 0 26px}
+.socks li{text-align:center;font-weight:700;overflow-wrap:anywhere;line-height:1.2}.socks svg{height:112px;margin:auto;transform-origin:50% 0;animation:sway 4s ease-in-out infinite alternate}
+.socks li:nth-child(2n) svg{animation-delay:-2s}.socks small{display:block;font-weight:400;font-size:14px}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.invite{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center}.invite b{font-size:44px;letter-spacing:.08em;color:var(--red);line-height:1}.invite p{margin:0}
+@media(max-width:640px){.invite{grid-template-columns:minmax(0,1fr);text-align:center}.invite p{margin:auto}}
+/* tree */
+.treeroom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,1fr);gap:22px;align-items:start}
+#tree{width:100%;max-height:78vh;touch-action:pan-y;-webkit-touch-callout:none;cursor:crosshair;overflow:visible;user-select:none;-webkit-user-select:none}
+#tree .o{cursor:default}#tree .me{cursor:grab;touch-action:none}
+.kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:6px 0 14px}
+.kit button{padding:3px;min-height:52px;background:#fffaf0;border:1.5px solid var(--line);display:grid;place-items:center}.kit button[aria-pressed=true]{border:3px solid var(--pine);background:#e2ead8}
+.kit svg{width:40px;height:40px}.sw{border-radius:50%!important;min-height:44px!important;width:44px;height:44px;border:2px solid #0002!important;background:var(--c)!important}.sw[aria-pressed=true]{outline:3px solid var(--pine);outline-offset:2px}
+.sws{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.lit .bulb{animation:tw 1.4s steps(2,jump-none) infinite alternate}.lit .bulb:nth-child(2n){animation-delay:-.7s}@keyframes tw{from{opacity:.35}to{opacity:1}}
+@media(max-width:860px){.treeroom{grid-template-columns:minmax(0,1fr)}#tree{max-height:64vh}}
+@media(max-width:600px){#tree{max-height:50dvh}.treeroom{gap:12px}.kit{display:flex;overflow-x:auto;padding-bottom:6px}.kit button{flex:0 0 56px}.sws{gap:7px}#cols .sw{width:36px;height:36px;min-height:36px!important;padding:0}.treeroom .card{padding:14px}}@media(max-width:360px){#steps{gap:4px}#steps li{font-size:11.5px;letter-spacing:-.03em}}
+/* kitchen */
+.jobs{display:grid;gap:8px;margin:0;padding:0;list-style:none}.jobs li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.jobs span small{display:block;color:var(--soft)}
+.table{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
+.dish{background:#faf2df;color:var(--ink);border-radius:3px;padding:14px 16px;box-shadow:0 2px 0 #0002,0 10px 22px #2a171233}.dish>svg{height:104px;margin:auto}.dish.raw>svg{filter:grayscale(1);opacity:.38}
+.dish h3{text-align:center;margin:4px 0 8px;overflow-wrap:anywhere}.dish ul{list-style:none;margin:0;padding:0;font-size:14px}.dish li{display:flex;align-items:center;gap:8px;padding:3px 0;min-height:34px}.dish li span{flex:1}.dish li button{min-height:36px;padding:4px 10px;font-size:14px}
+.tick{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #b99792}.tick.y{background:var(--pine);border-color:var(--pine);box-shadow:inset 0 0 0 3px #fff}
+.prog{height:14px;border-radius:2px;background:#ffffff3d;overflow:hidden;max-width:520px;margin:14px auto 0}.prog i{display:block;height:100%;background:var(--cream);transition:width .4s}
+.stars{display:flex;justify-content:center;gap:3px}.stars svg{width:18px;height:18px}
+#game{width:100%;touch-action:none;border-radius:8px;background:#f6e9e2;user-select:none;-webkit-user-select:none}
+#hit{-webkit-touch-callout:none;width:100%;min-height:60px;font-size:19px;margin-top:12px;touch-action:none;user-select:none;-webkit-user-select:none}
+/* presents */
+.letter{max-width:760px;margin:auto}.letter label{font-size:18px}
+#shot{max-height:300px;max-width:100%;border-radius:6px;margin:10px 0;display:block}
+.seals{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;list-style:none;padding:0;margin:22px 0 0}.seals li{border:2px solid var(--pine);border-radius:3px;padding:6px 14px}.seals li.y{background:var(--pine);color:var(--cream);font-weight:700}
+.box{width:min(400px,78vw);margin:0 auto 18px;overflow:visible}.box .lid{transition:transform .8s cubic-bezier(.3,1.6,.6,1);transform-origin:200px 120px}.box .shake{animation:shk 2.4s infinite;transform-origin:50% 90%}
+@keyframes shk{0%,80%,100%{transform:rotate(0)}84%,92%{transform:rotate(-2deg)}88%,96%{transform:rotate(2deg)}}
+.gift.card{border:0}.gift{max-width:820px;margin:auto;overflow:hidden;padding:0;animation:pop .6s}.gift .top{background:var(--c);color:var(--t);padding:26px clamp(18px,4vw,38px)}.gift .top h2{overflow-wrap:anywhere}.gift .top p{margin:6px 0 0}
+.gift .body{padding:clamp(18px,4vw,38px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 34px;align-items:start}.gift img{width:100%;border-radius:6px;grid-row:span 3}.gift dt{font-weight:700;color:var(--red)}.gift dd{margin:3px 0 0;font-size:17px;white-space:pre-wrap;overflow-wrap:anywhere}
+@keyframes pop{from{transform:translateY(40px) scale(.96);opacity:0}}@media(max-width:640px){.gift .body{grid-template-columns:minmax(0,1fr)}}
+.from{text-align:center;margin:20px 0}.from h2{animation:pop .7s;overflow-wrap:anywhere}
+.keep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:30px;align-items:center}.keep #tree{cursor:default;max-height:70vh}.feast{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:14px;text-align:center}.feast svg{height:78px;margin:auto}
+.pile{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:14px}.pile button{background:var(--c);color:var(--t);min-height:110px;overflow-wrap:anywhere}
+@media(max-width:760px){.keep{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<script src="peerjs.min.js"></script>
+<script src="net.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const hex=(c,d='#b51c15')=>/^#[0-9a-f]{6}$/i.test(c)?c:d;
+const num=(n,d=0)=>Number.isFinite(+n)?+n:d;
+const onCol=c=>{const n=parseInt(hex(c).slice(1),16);return ((n>>16)*299+(n>>8&255)*587+(n&255)*114)/1000>150?'#2b0f0c':'#ffffff'};
+const rid=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(36).padStart(2,'0')).join('');
+const shuffle=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.floor(Math.random()*i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const mem={};
+const LS={get(k){try{return JSON.parse(localStorage.getItem('cld:'+k))}catch{return mem[k]??null}},set(k,v){mem[k]=v;try{localStorage.setItem('cld:'+k,JSON.stringify(v))}catch{}},del(k){delete mem[k];try{localStorage.removeItem('cld:'+k)}catch{}}};
+
+/* ---------- things to draw ---------- */
+const COL=['#b3261a','#1f4a33','#dda63a','#ffffff','#2f6f78','#6b3d57','#e8829a','#c0c7cf'];
+const CNAME=['Red','Pine','Gold','White','Blue','Purple','Pink','Silver'];
+const starP=(r,q=.42)=>'M'+Array.from({length:10},(_,i)=>{const a=i*Math.PI/5-Math.PI/2,d=i%2?r*q:r;return (Math.cos(a)*d).toFixed(1)+' '+(Math.sin(a)*d).toFixed(1)}).join('L')+'Z';
+const rays=(R,q,n,k=0)=>'M'+Array.from({length:n*2},(_,i)=>{const a=i*Math.PI/n,d=i%2?q:R*(k?.78+.22*Math.sin(i*2.7):1);return (Math.cos(a)*d).toFixed(1)+' '+(Math.sin(a)*d).toFixed(1)}).join('L')+'Z';
+const flower=`<path fill="#1f4a33" transform="scale(1.15)" d="${starP(30,.4)}"/><path fill="#f7eedb" transform="rotate(36)" d="${starP(24,.45)}"/><circle r="4.5" fill="#b51c15"/>`;
+const ORN={
+ bauble:['Bauble',c=>`<path d="M-4-19h8v6h-8z" fill="#b98a2a"/><circle r="15" fill="${c}"/><path d="M0-15A15 15 0 0 1 0 15 22 22 0 0 0 0-15" fill="#0002"/><circle cx="-5" cy="-5" r="3.5" fill="#fff9"/>`],
+ stripe:['Striped bauble',c=>`<path d="M-4-19h8v6h-8z" fill="#b98a2a"/><circle r="15" fill="${c}"/><path d="M-14-5Q0 2 14-5V2Q0 9-14 2Z" fill="${c=='#ffffff'?'#b3261a':'#fff'}"/><circle r="15" fill="none" stroke="#0002"/>`],
+ star:['Star',c=>`<path d="${starP(18,.45)}" fill="${c}" stroke="#0003"/>`],
+ heart:['Heart',c=>`<path d="M0 16C-26-2-14-18 0-7 14-18 26-2 0 16Z" fill="${c}" stroke="#0003"/>`],
+ bell:['Bell',c=>`<circle cy="13" r="4" fill="#5a2c14"/><path d="M-15 11Q-10 6-9-4-8-15 0-15 8-15 9-4 10 6 15 11Z" fill="${c}" stroke="#0003"/>`],
+ bow:['Bow',c=>`<path d="M-3 2-10 18-3 14 0 4 4 14 11 18 4 2Z" fill="${c}" stroke="#0003"/><path d="M0 0-18-11V10ZM0 0 18-11V10Z" fill="${c}" stroke="#0003"/><circle r="4.5" fill="${c}" stroke="#0004"/>`],
+ flake:['Snowflake',c=>`<g stroke="${c}" stroke-width="3" stroke-linecap="round">${[0,60,120].map(a=>`<path transform="rotate(${a})" d="M0-17V17M-5-14 0-9 5-14M-5 14 0 9 5 14" fill="none"/>`).join('')}</g>`],
+ cane:['Candy cane',c=>`<path d="M5 18V-7A7 7 0 0 0-9-7V-4" fill="none" stroke="#f7eedb" stroke-width="8" stroke-linecap="round"/><path d="M5 18V-7A7 7 0 0 0-9-7V-4" fill="none" stroke="${c=='#ffffff'?'#b3261a':c}" stroke-width="8" stroke-dasharray="5 5"/>`],
+ ginger:['Gingerbread person',c=>`<path d="M0-18A8 8 0 0 1 6-5H15A4 4 0 0 1 15 3H7L11 15A4 4 0 0 1 3 17L0 10-3 17A4 4 0 0 1-11 15L-7 3H-15A4 4 0 0 1-15-5H-6A8 8 0 0 1 0-18Z" fill="#a8622c"/><g fill="${c}"><circle cy="-1" r="2"/><circle cy="5" r="2"/></g><path d="M-3-12v1M3-12v1M-3-8Q0-6 3-8" stroke="#f7eedb" stroke-width="1.6" fill="none"/>`],
+ candle:['Candle',c=>`<path d="${rays(23,11,13,1)}" transform="translate(0 -11)" fill="#f7eedb"/><path d="M-4-3H4V15H-4Z" fill="#f7eedb"/><path d="M-4 3 4-1V3L-4 7ZM-4 11 4 7V11L-4 15Z" fill="${c=='#ffffff'?'#b3261a':c}"/><path d="M-4 14H4V18H11V21H-11V18H-4Z" fill="#1c1a24"/><path d="M0-20Q5-12 2-6 0-3-2-6-5-11 0-20Z" fill="#b3261a"/>`],
+ name:['Your initial',(c,ch)=>`<path d="M-4-20h8v6h-8z" fill="#b98a2a"/><circle r="16" fill="${c}" stroke="#0002"/><text y="6" text-anchor="middle" font-size="18" font-weight="700" fill="${onCol(c)}">${esc(ch)}</text>`]};
+const TREES={green:['Pine'],snow:['Snowy'],white:['White'],pink:['Pink'],blue:['Blue']};
+const TOPS={burst:['Atomic star','<use href="#atom" transform="scale(.17)" fill="#b3261a" stroke="#b3261a"/><circle r="5" fill="#f7eedb"/>'],flower:['Christmas flower',flower],star:['Gold star',`<path d="${starP(32,.42)}" fill="#dda63a"/>`],flake:['Snowflake',`<g transform="scale(1.7)">${ORN.flake[1]('#ffffff')}</g>`],bow:['Red bow',`<g transform="scale(1.8)">${ORN.bow[1]('#e23a31')}</g>`],angel:['Angel',`<path d="M0-2-30-16Q-34 10 0 12 34 10 30-16Z" fill="#f7eedb"/><path d="M0-8 17 30H-17Z" fill="#dda63a"/><circle cy="-14" r="9" fill="#e9b48c"/><ellipse cy="-28" rx="10" ry="3" fill="none" stroke="#dda63a" stroke-width="3"/>`]};
+const GARS={curls:['Ink curls'],lights:['Lights'],beads:['Gold beads'],ribbon:['Ribbon'],popcorn:['Popcorn'],none:['None']};
+const swag=[[195,72],[300,112],[425,158],[560,212]];
+const half=y=>Math.max(12,(y-60)*.4);
+function garland(g){if(!GARS[g]||g=='none')return '';
+ return swag.map(([y,w],k)=>{const P=t=>[300-w+2*w*t,y-18+(k%2?1:-1)*(t-.5)*26+Math.sin(t*Math.PI)*34];
+  if(g=='curls')return Array.from({length:Math.round(w/52)+1},(_,i,N=Math.round(w/52)+1)=>{const[x,y]=P((i+.5)/N);return `<path transform="translate(${(x-24).toFixed(0)} ${(y+(i%2?-14:12)).toFixed(0)}) rotate(${i%2?18:-14})" d="M0 0Q6 16 14 10T10 0Q8 14 24 12T20 2Q20 16 36 13T32 4Q36 16 50 10" fill="none" stroke="#14100f" stroke-width="2" stroke-linecap="round"/>`}).join('');
+  if(g=='ribbon'){const p=Array.from({length:21},(_,i)=>P(i/20).map(v=>v.toFixed(1)).join(' ')).join('L');return `<path d="M${p}" fill="none" stroke="#b3261a" stroke-width="12"/><path d="M${p}" fill="none" stroke="#f7eedb" stroke-width="2"/>`}
+  const n=Math.round(w/(g=='lights'?15:7)),pts=Array.from({length:n+1},(_,i)=>P(i/n));
+  return '<g>'+(g=='lights'?`<path d="M${pts.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="#0a2b0b" stroke-width="2"/>`:'')+pts.map(([x,y],i)=>g=='lights'?`<circle class="bulb" cx="${x.toFixed(1)}" cy="${(y+4).toFixed(1)}" r="6" fill="${['#ffd54a','#ff5a4d','#7fc8ff','#fff'][i%4]}"/>`:g=='beads'?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#dda63a"/>`:`<circle cx="${x.toFixed(1)}" cy="${(y+(i%2?2:-2)).toFixed(1)}" r="6.5" fill="${i%4?'#fff8e6':'#b3261a'}"/>`).join('')+'</g>'}).join('')}
+function treeBase(d){const k=TREES[d.tree]?d.tree:'green';return '<path d="M282 620H318V712H282Z" fill="#4a2616"/><path d="M228 694H372L358 742H242Z" fill="#b3261a"/><path d="M300 694H372L358 742H300Z" fill="#8d1a10"/>'+`<image href="tree-${k}.webp" width="600" height="760"/>`}
+const TOPPOS='translate(300 40)';
+
+const plate='<ellipse cx="60" cy="72" rx="56" ry="13" fill="#d9c5c1"/><ellipse cx="60" cy="68" rx="56" ry="13" fill="#f6eeec"/><ellipse cx="60" cy="67" rx="42" ry="8" fill="#e6d8d5"/>';
+const bowl=(c,t)=>`<ellipse cx="60" cy="40" rx="46" ry="14" fill="${c}"/>${t}<path d="M12 42H108Q104 82 60 82 16 82 12 42Z" fill="#b3261a"/><path d="M60 42H108Q104 82 60 82Z" fill="#8d1a10"/><path d="M13 48H107" stroke="#f7eedb" stroke-width="3"/>`;
+const dots=(c,r,p)=>p.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`).join('');
+const DISH={
+ turkey:['Roast turkey',plate+'<path d="M24 60Q22 26 60 24 98 26 96 60 78 72 60 72 42 72 24 60Z" fill="#b5652b"/><path d="M60 24Q98 26 96 60 78 72 60 72 74 48 60 24Z" fill="#934b1c"/><path d="M84 48Q104 40 108 54 104 66 86 62Z" fill="#c97a3b"/><path d="M106 50l9-5M107 56l9 3" stroke="#f7eedb" stroke-width="5" stroke-linecap="round"/><path d="M34 44Q44 32 56 32" stroke="#e0a066" stroke-width="4" fill="none" stroke-linecap="round"/>',[['chop','Chop the onion and sage'],['stir','Whisk the herb butter'],['pour','Pour in the stock'],['bake','Roast until golden']]],
+ potato:['Mashed potatoes',bowl('#f3dc9b','<path d="M18 40Q26 14 46 22 58 6 74 20 96 14 102 40 60 58 18 40Z" fill="#fbeab6"/><path d="M52 24h15l-3 10H49Z" fill="#dda63a"/>'),[['chop','Chop the potatoes'],['pour','Pour the warm milk'],['stir','Mash until smooth'],['bake','Brown the top']]],
+ mac:['Mac and cheese',bowl('#f2a52a','<g fill="none" stroke="#ffc95c" stroke-width="6" stroke-linecap="round"><path d="M28 36q8-14 16 0M50 30q8-14 16 0M74 36q8-14 16 0M40 44q8-12 16 0M64 45q8-12 16 0"/></g>'),[['pour','Pour the milk'],['stir','Melt in the cheese'],['chop','Slice the bread for crumbs'],['bake','Bake until bubbling']]],
+ beans:['Green beans',plate+'<g stroke="#3f8a34" stroke-width="7" stroke-linecap="round"><path d="M28 62 84 44M32 50 92 62M38 66 78 36M30 58H94"/></g><g stroke="#6bb558" stroke-width="3" stroke-linecap="round"><path d="M36 58 80 44M42 52 86 60"/></g>'+dots('#e9cf9c',4,[[50,50],[68,56],[60,44]]),[['chop','Trim the beans'],['stir','Toss with garlic'],['pour','Pour the lemon butter'],['bake','Blister them in the oven']]],
+ cran:['Cranberry sauce',bowl('#a3123a',dots('#d42350',7,[[34,38],[50,33],[66,36],[82,34],[42,44],[58,44],[74,43]])+dots('#ff91a8',2,[[32,36],[48,31],[64,34],[80,32]])),[['chop','Slice the orange peel'],['pour','Pour the orange juice'],['stir','Stir as they pop'],['bake','Simmer until glossy']]],
+ stuffing:['Stuffing',plate+'<path d="M20 64Q24 30 60 28 96 30 100 64 60 76 20 64Z" fill="#b98145"/>'+dots('#dba869',6,[[38,48],[56,40],[74,44],[88,56],[48,58],[66,56]])+dots('#4b8a3c',3,[[46,46],[66,36],[80,52],[34,58],[58,64]]),[['chop','Cube the bread'],['stir','Fold in the celery'],['pour','Pour over the broth'],['bake','Bake until crisp']]],
+ cookies:['Sugar cookies',plate+`<g transform="translate(38 50) scale(1.1)"><path d="${starP(20,.5)}" fill="#e9c27e"/><path d="${starP(13,.5)}" fill="#f7eedb"/></g><g transform="translate(80 48)"><path d="M0-22 17 14H-17Z" fill="#e9c27e"/><path d="M0-13 10 9H-10Z" fill="#3f7663"/></g><g transform="translate(59 60)"><circle r="12" fill="#e9c27e"/><circle r="8" fill="#b3261a"/></g>`,[['stir','Cream butter and sugar'],['pour','Pour the vanilla'],['chop','Cut out the shapes'],['bake','Bake until just golden']]],
+ ginger:['Gingerbread house','<ellipse cx="60" cy="80" rx="54" ry="8" fill="#f6eeec"/><path d="M26 42H94V80H26Z" fill="#a8622c"/><path d="M60 42H94V80H60Z" fill="#8c4d1f"/><path d="M60 6 108 46H12Z" fill="#f7eedb"/><path d="M60 16 92 44H28Z" fill="#b3261a"/><path d="M52 56h16v24H52Z" fill="#f7eedb"/><path d="M32 52h12v12H32ZM76 52h12v12H76Z" fill="#ffd54a"/>'+dots('#1f4a33',4,[[60,30],[46,40],[74,40]]),[['stir','Mix the dough'],['chop','Cut the walls'],['pour','Pour the molasses'],['bake','Bake the panels']]],
+ pie:['Mince pies',plate+'<path d="M22 46H98L90 70H30Z" fill="#c98a45"/><ellipse cx="60" cy="46" rx="42" ry="13" fill="#e9b66c"/><path d="M40 44 60 36 80 44M44 52H76" stroke="#a8622c" stroke-width="3" fill="none"/>'+`<path transform="translate(60 45)" d="${starP(12,.5)}" fill="#fff4dc"/>`,[['chop','Chop the apple'],['stir','Stir the filling'],['pour','Pour in the cider'],['bake','Bake until crisp']]],
+ log:['Yule log',plate+'<path d="M26 36H92Q104 36 104 50 104 64 92 64H26Z" fill="#5a2c14"/><circle cx="28" cy="50" r="15" fill="#7b4522"/><path d="M28 50m-9 0a9 9 0 1 1 9 9M28 50m-4 0a4 4 0 1 1 4 4" stroke="#f3dcc0" stroke-width="3" fill="none"/><path d="M50 42h40M54 52h42M50 59h34" stroke="#7b4522" stroke-width="2"/><path d="M66 36Q58 22 72 28 86 20 80 36Z" fill="#3f7663"/>'+dots('#b3261a',4,[[72,33],[79,35]]),[['stir','Fold the batter'],['pour','Pour the melted chocolate'],['chop','Shave the chocolate'],['bake','Bake the sponge']]],
+ cocoa:['Hot chocolate','<ellipse cx="54" cy="82" rx="44" ry="6" fill="#f6eeec"/><path d="M82 38h10q14 0 12 16t-22 14" fill="none" stroke="#f7eedb" stroke-width="8"/><path d="M18 28H88V62Q88 82 68 82H38Q18 82 18 62Z" fill="#f7eedb"/><path d="M53 28H88V62Q88 82 68 82H53Z" fill="#ead9d6"/><path d="M18 48H88V58H18Z" fill="#b3261a"/><ellipse cx="53" cy="28" rx="35" ry="9" fill="#6b3416"/><g fill="#f7eedb"><rect x="34" y="18" width="13" height="12" rx="3"/><rect x="52" y="22" width="13" height="11" rx="3"/><rect x="62" y="15" width="12" height="11" rx="3"/></g>',[['chop','Chop the chocolate'],['pour','Pour the milk'],['stir','Whisk until frothy'],['bake','Toast the marshmallows']]],
+ rolls:['Cinnamon rolls',plate+[[34,52],[60,58],[86,52],[47,38],[74,38]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="15" fill="#d99a53"/><path d="M${x-9} ${y}a9 9 0 1 1 9 9M${x-4} ${y}a4 4 0 1 1 4 4" stroke="#8c4d1f" stroke-width="3" fill="none"/><path d="M${x-10} ${y-9}q9-5 19 3" stroke="#f7eedb" stroke-width="4" fill="none" stroke-linecap="round"/>`).join(''),[['stir','Knead the dough'],['pour','Pour the melted butter'],['chop','Slice the rolls'],['bake','Bake until puffed']]],
+ own:['Our own dish','<path d="M24 36H96V66Q96 82 80 82H40Q24 82 24 66Z" fill="#1f4a33"/><path d="M60 36H96V66Q96 82 80 82H60Z" fill="#3f7663"/><path d="M24 46H12V58H24M96 46H108V58H96" fill="none" stroke="#1f4a33" stroke-width="6"/><path d="M20 26H100V36H20ZM54 16H66V26H54Z" fill="#b3261a"/>',[['chop','Chop everything'],['stir','Stir the pot'],['pour','Add the secret ingredient'],['bake','Cook until it smells right']]]};
+const art=k=>`<svg viewBox="0 0 120 92" aria-hidden="true">${(DISH[k]||DISH.own)[1]}</svg>`;
+const starRow=n=>`<div class="stars" role="img" aria-label="${n} of 3 stars">${[1,2,3].map(i=>`<svg viewBox="-20 -20 40 40"><path d="${starP(18,.45)}" fill="${i<=n?'#e0a21b':'#e3cfcb'}"/></svg>`).join('')}</div>`;
+const sock=c=>`<svg viewBox="0 0 90 120" aria-hidden="true"><path d="M45 0v14" stroke="#5a2c14" stroke-width="3"/><path d="M26 26H64V70Q66 84 78 90 88 104 72 112 50 118 34 98 26 86 26 70Z" fill="${c}"/><path d="M50 26H64V70Q66 84 78 90 88 104 72 112 60 90 50 74Z" fill="#0002"/><rect x="20" y="12" width="50" height="22" rx="6" fill="#f7eedb"/><path d="M45 34" /></svg>`;
+const present=(c,open)=>{const r=onCol(c)=='#ffffff'?'#fff':'#b3261a';return `<svg class="box" viewBox="0 0 400 ${open?340:350}" aria-hidden="true"><g class="${open?'':'shake'}"><path d="M60 150H340V340H60Z" fill="${c}"/><path d="M200 150H340V340H200Z" fill="#0002"/><path d="M176 150H224V340H176Z" fill="${r}"/><g class="lid" ${open?'style="transform:translate(90px,-60px) rotate(24deg)"':''}><path d="M44 104H356V156H44Z" fill="${c}"/><path d="M44 140H356V156H44Z" fill="#0002"/><path d="M176 104H224V156H176Z" fill="${r}"/><path d="M200 102Q90 96 116 40 158 10 200 102 242 10 284 40 310 96 200 102Z" fill="none" stroke="${r}" stroke-width="20"/></g></g></svg>`};
+
+/* ---------- services ---------- */
+let db,user,assets,room,me,ready;
+const S={code:null,p:null,guests:[],orn:[],done:{},cards:{},bits:{},subs:[],online:null,peers:[],stage:null,joinedAs:null};
+const use=n=>window.claude?.use?claude.use(n).catch(()=>null):Promise.resolve(null);
+ready=(async()=>{[db,user]=await Promise.all([use('db'),use('user')]);
+ me=user?await user.id():null;if(!me){me=LS.get('guest');if(!me){me='g'+rid();LS.set('guest',me)}}
+ use('assets').then(a=>{assets=a;S.stage=='gifts'&&photoBox()});use('room').then(r=>{room=r;if(S.code)enterRoom()});return !!db})();
+const msg=e=>({invalid_argument:"Your account can look but not save yet. Ask whoever shared this page to make you an Editor from its Share button.",quota_exceeded:'This site is full. Old parties need clearing before anything new can be saved.',resource_exhausted:'That was a lot at once. Wait a few seconds and try again.',revoked:'The connection to the party was lost. Reload the page.'}[e?.code]||"That didn't save. Check your connection and try again.");
+let tt;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,5000)};
+/* writes to one document wait for each other */
+const chain={};
+const write=(path,op,data)=>{const run=async()=>{const r=db.doc(path);try{return await(op=='delete'?r.delete():r[op](data))}catch(e){if(e?.code!='unavailable')throw e;await new Promise(s=>setTimeout(s,500+Math.random()*700));return op=='delete'?r.delete():r[op](data)}};
+ const p=(chain[path]||Promise.resolve()).catch(()=>{}).then(run);chain[path]=p;return p};
+const save=(...a)=>write(...a).then(()=>true,e=>{toast(msg(e));return false});
+const P=(s='')=>'parties/'+S.code+s;
+
+/* ---------- dialogs ---------- */
+const dlg=$('#dlg');let onClose=null;
+const openDlg=(html,close)=>{onClose?.();onClose=close||null;$('#dlgIn').innerHTML=html;if(!dlg.open)dlg.showModal();$$('[data-x]',dlg).forEach(b=>b.onclick=()=>dlg.close())};
+dlg.addEventListener('close',()=>{const f=onClose;onClose=null;f?.();$('#dlgIn').innerHTML=''});
+const ask=(title,text,yes,fn)=>{openDlg(`<h3>${esc(title)}</h3><p>${esc(text)}</p><div class="end"><button class="line" data-x>Not yet</button><button class="go" id="yes">${esc(yes)}</button></div>`);$('#yes').onclick=()=>{dlg.close();fn()}};
+
+/* ---------- home ---------- */
+const theme=()=>document.body.classList.toggle('cream',S.code?['tree','gifts','end'].includes(S.stage):!$('#home').classList.contains('shut'));
+const celebrate=()=>{$('#home').classList.remove('shut');theme()};
+$('#open').onclick=()=>{celebrate();theme();$('#setup').focus({preventScroll:true});scrollTo(0,0)};
+$('#cover').onclick=()=>{$('#home').classList.add('shut');theme();scrollTo(0,0);$('#open').focus({preventScroll:true})};
+$('#max').innerHTML=Array.from({length:15},(_,i)=>`<option value="${i+1}" ${i==14?'selected':''}>${i?i+1:'1 (just me)'}</option>`).join('');
+$('#menu').innerHTML=Object.entries(DISH).filter(([k])=>k!='own').map(([k,d],i)=>`<label><input type="checkbox" id="m-${k}" value="${k}" ${['turkey','potato','mac','beans','cookies','pie','log','cocoa'].includes(k)?'checked':''}><span>${d[0]}</span></label>`).join('');
+const loc=t=>{const d=new Date(t);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,16)};
+$('#when').value=loc(Math.ceil((Date.now()+18e5)/36e5)*36e5);
+{const f=LS.get('form')||{};for(const[k,v]of Object.entries(f)){const e=document.getElementById(k);if(e&&e.closest('#home')&&!(k=='when'&&new Date(v)<Date.now()))e.type=='checkbox'?e.checked=!!v:e.value=v}
+$('#home').addEventListener('input',e=>{f[e.target.id]=e.target.type=='checkbox'?e.target.checked:e.target.value;LS.set('form',f)})}
+const picks=()=>$$('#menu input:checked').map(x=>x.value);
+$('#menu').addEventListener('change',e=>{if(picks().length+($('#own').value.trim()?1:0)>8){e.target.checked=false;$('#makeErr').textContent='Eight dishes is the most. Take one off first.'}else $('#makeErr').textContent=''});
+const busy=async(form,err,fn)=>{const b=$('button',form),t=b.textContent;b.disabled=true;b.textContent='One moment…';err.textContent='';
+ try{const ok=await Promise.race([ready,new Promise(r=>setTimeout(r,70000,false))]);if(!ok)throw{say:'The party needs you signed in to Claude. Open this page while signed in, then try again.'};await fn()}catch(e){err.textContent=e.say||msg(e)}b.disabled=false;b.textContent=t};
+$('#make').onsubmit=e=>{e.preventDefault();busy(e.target,$('#makeErr'),async()=>{
+ const own=$('#own').value.trim(),d=picks().map(k=>({k,n:DISH[k][0]}));if(own)d.push({k:'own',n:own});
+ if(!d.length)throw{say:'Pick at least one dish.'};if(d.length>8)throw{say:'Eight dishes is the most. Take one off first.'};
+ const at=new Date($('#when').value).getTime();if(!at)throw{say:'Choose a day and time.'};
+ const hn=$('#hname').value.trim(),pn=$('#pname').value.trim();if(!hn||!pn)throw{say:'Fill in the party name and your name.'};
+ let code;for(let i=0;i<6;i++){code=Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ'[Math.floor(Math.random()*24)]).join('');if(!(await db.doc('parties/'+code).get()).exists)break;code=null}
+ if(!code)throw{say:'Could not make a code. Try once more.'};
+ await write('parties/'+code,'set',{name:pn,host:me,at,max:+$('#max').value,dishes:d,stage:'lobby',made:Date.now()});
+ await write(`parties/${code}/guests/${me}`,'set',{name:hn,joined:Date.now()});
+ enter(code)})};
+$('#join').onsubmit=e=>{e.preventDefault();busy(e.target,$('#joinErr'),async()=>{
+ const code=$('#code').value.trim().toUpperCase(),n=$('#jname').value.trim();if(!/^[A-Z]{4}$/.test(code))throw{say:'A party code is four letters.'};if(!n)throw{say:'Add your name.'};
+ const s=await db.doc('parties/'+code).get();if(!s.exists)throw{say:window.claude?.direct?'No party with that code is open right now. Check the code, and ask your host to keep the page open.':"There's no party with that code. Check it with your host."};
+ const col=db.collection(`parties/${code}/guests`),g=await col.get(),max=num(s.data().max,15),mine=g.docs.find(d=>d.id==me);
+ if(!mine){if(g.size>=max)throw{say:`${max==1?'This party is just for one.':`This party is full (${max} guests).`}`};
+  if(g.docs.some(d=>String(d.data().name).toLowerCase()==n.toLowerCase()))throw{say:"Someone's already here with that name. Add an initial so people can tell you apart."};
+  await write(`parties/${code}/guests/${me}`,'set',{name:n,joined:Date.now()});
+  const all=(await col.get()).docs.map(d=>[num(d.data().joined),d.id]).sort((a,b)=>a[0]-b[0]||(a[1]<b[1]?-1:1));
+  if(all.findIndex(x=>x[1]==me)>=max){await write(`parties/${code}/guests/${me}`,'delete');throw{say:'The last place just went. This party is full.'}}}
+ enter(code)})};
+const mine=()=>{const l=LS.get('mine')||[];$('#mine').innerHTML=l.length?'<h3>Your parties</h3>'+l.map(p=>`<button data-c="${esc(p.c)}"><span>${esc(p.n)}</span><span>${esc(p.c)}</span></button>`).join(''):'';$$('#mine button').forEach(b=>b.onclick=async()=>{b.disabled=true;await ready?tryEnter(b.dataset.c):toast('Sign in to Claude to open your party.');b.disabled=false})};
+async function tryEnter(c){try{const s=await db.doc(`parties/${c}/guests/${me}`).get();if(s.exists)enter(c);else{$('#code').value=c;$('#jname').focus()}}catch(e){toast(msg(e))}}
+
+/* ---------- entering and leaving ---------- */
+function enter(code){celebrate();leaveParty(true);S.code=code;try{history.replaceState(null,'','#party-'+code.toLowerCase())}catch{}
+ $('#home').hidden=true;$('#party').hidden=false;$('#bar').hidden=false;$('#stage').innerHTML='<p class="head">Opening the door…</p>';scrollTo(0,0);
+ const slow=setTimeout(()=>toast("The party is taking a while to load. Check your connection."),10000);
+ const dead=e=>{clearTimeout(slow);toast(msg(e))};
+ S.subs=[db.doc(P()).onSnapshot(s=>{if(s.exists){clearTimeout(slow);S.p=s.data();const l=(LS.get('mine')||[]).filter(x=>x.c!=code);l.unshift({c:code,n:S.p.name});LS.set('mine',l.slice(0,6));draw()}else if(!s.metadata.fromCache){clearTimeout(slow);leaveParty();toast('That party no longer exists.')}},dead),
+ db.collection(P('/guests')).onSnapshot(s=>{S.guests=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>num(a.joined)-num(b.joined)||(a.id<b.id?-1:1));
+  const here=S.guests.some(g=>g.id==me);if(here)S.joinedAs=code;else if(S.joinedAs==code&&!s.metadata.fromCache){leaveParty();toast("You're no longer on this guest list.");return}draw()},dead),
+ db.collection(P('/ornaments')).onSnapshot(s=>{S.orn=s.docs.map(d=>({id:d.id,...d.data()}));draw()},dead),
+ db.collection(P('/done')).onSnapshot(s=>{S.done=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));draw()},dead),
+ db.collection(P('/cards')).onSnapshot(s=>{S.cards=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));draw()},dead),
+ db.collection(P('/bits')).onSnapshot(s=>{S.bits=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));draw()},dead)];
+ enterRoom()}
+let nr=null;
+async function enterRoom(){if(!room||!S.code)return;const c=S.code;try{const r=await room.join('party-'+c.toLowerCase());if(S.code!=c){r.leave();return}nr=r;r.presence({g:me});
+ r.onPeers(ch=>{S.peers=ch.peers;const on=new Set(ch.peers.map(p=>p.by||p.presence.g).filter(Boolean));const k=[...on].sort().join();if(k!=S.onKey){S.onKey=k;S.online=on;draw()}cursors();if(S.stage=='cook')stoves()},()=>{nr=null;S.online=null;draw()})}catch{nr=null}}
+function leaveParty(quiet){S.subs.forEach(f=>f());nr?.leave().catch(()=>{});nr=null;Object.assign(S,{code:null,p:null,guests:[],orn:[],done:{},cards:{},bits:{},subs:[],online:null,onKey:null,peers:[],stage:null,joinedAs:null});clearInterval(tick);if(dlg.open)dlg.close();
+ if(!quiet){try{history.replaceState(null,'','#home')}catch{}$('#home').hidden=false;$('#party').hidden=true;$('#bar').hidden=true;celebrate();mine();scrollTo(0,0)}}
+$('#leave').onclick=()=>{leaveParty();toast('The party is still going. Open it again under Your parties.')};
+
+const G=id=>S.guests.find(g=>g.id==id);
+const nm=id=>id==me?'You':G(id)?.name||'Someone';
+const real=id=>G(id)?.name||'Someone who left';
+const hue=id=>{const i=S.guests.findIndex(g=>g.id==id);return ['#3f7663','#e0b04a','#2f6f78','#6b3d57','#c77f12','#8c4d1f','#1c7a78','#b8436a'][Math.max(0,i)%8]};
+const host=()=>S.p?.host==me;
+const upd=d=>save(P(),'update',d);
+
+/* ---------- frame ---------- */
+const STAGES=[['lobby','Arrive'],['tree','Tree'],['cook','Kitchen'],['gifts','Gifts'],['reveal','Unwrap'],['end','Keep']];
+let queued=0;
+function draw(){if(queued)return;queued=1;queueMicrotask(()=>{queued=0;if(S.p&&S.guests.length)paint()})}
+function paint(){const st=STAGES.some(s=>s[0]==S.p.stage)?S.p.stage:'lobby',V=VIEW[st];
+ $('#ptitle').textContent=S.p.name;$('#crowd').textContent=S.online?`${S.guests.filter(g=>S.online.has(g.id)||g.id==me).length} of ${S.guests.length} online`:`${S.guests.length} guests`;
+ if(S.stage!=st){S.stage=st;theme();clearInterval(tick);if(dlg.open)dlg.close();$('#stage').innerHTML='';V.mount($('#stage'));scrollTo(0,0)}
+ V.update();
+ const at=STAGES.findIndex(s=>s[0]==st);$('#steps').innerHTML=STAGES.map((s,i)=>`<li class="${i<at?'was':i==at?'on':''}" ${i==at?'aria-current="step"':''}>${s[1]}</li>`).join('');
+ const n=host()?V.next?.():null,key=JSON.stringify([host(),n?.t,at,nm(S.p.host)]);
+ if($('#ctl').dataset.k!=key){$('#ctl').dataset.k=key;$('#ctl').innerHTML=host()?`${at?'<button class="txt" id="back">Back a step</button>':''}${n?`<button id="next">${esc(n.t)}</button>`:''}`:st=='end'?'':`<span>${esc(real(S.p.host))} is hosting and moves the party on</span>`;
+  $('#next')&&($('#next').onclick=()=>VIEW[S.stage].next().go());$('#back')&&($('#back').onclick=()=>ask('Go back a step?','Everyone goes back with you. Nothing anyone made is lost.','Go back',()=>upd({stage:STAGES[STAGES.findIndex(s=>s[0]==S.stage)-1][0]})))}
+ if($('#guestlist'))listGuests()}
+function listGuests(){const el=$('#guestlist');if(!el)return;el.innerHTML=S.guests.map(g=>`<li><i class="dot ${S.online?.has(g.id)||g.id==me?'on':''}"></i><span>${esc(g.name)}${g.id==me?' (you)':''}${g.id==S.p.host?', host':''}</span>${host()&&g.id!=me?`<button class="line" data-rm="${esc(g.id)}">Remove</button>`:''}</li>`).join('')+(!host()&&!S.online?.has(S.p.host)?`<li><span class="hint">If ${esc(real(S.p.host))} can't be here, someone else can host.</span><button class="line" id="take">Take over</button></li>`:'');
+ $$('[data-rm]',el).forEach(b=>b.onclick=()=>{const id=b.dataset.rm;ask(`Remove ${real(id)}?`,'Their decorations stay on the tree. They can come back with the code.','Remove',async()=>{if(S.p.ring?.includes(id))await upd({ring:S.p.ring.filter(x=>x!=id)});save(P('/guests/'+id),'delete')})});
+ $('#take')&&($('#take').onclick=()=>{dlg.close();upd({host:me}).then(ok=>ok&&toast("You're the host now."))})}
+$('#crowd').onclick=()=>{openDlg('<h3>Guest list</h3><ul class="who" id="guestlist"></ul><div class="end"><button class="go" data-x>Close</button></div>');listGuests()};
+
+/* ---------- lobby ---------- */
+let tick;const VIEW={};
+const fmt=t=>new Date(t).toLocaleString([], {weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+VIEW.lobby={mount(r){const solo=S.p.max==1;r.innerHTML=`<div class="head"><h2 id="lt"></h2><div id="count" role="timer"></div><p id="lw"></p></div><div class="mantel"></div><ul class="socks" id="socks"></ul>
+ <div class="card invite"><b>${esc(S.code)}</b><p>${solo?'This party is just for you. Start whenever you like.':"Send friends this invite, and keep the page open so they can come in. The time above shows in each person's own time zone."}</p><div class="row"><button class="go" id="copy" ${solo?'hidden':''}>Copy invite</button><button class="line" id="move" hidden>Change time</button></div></div>`;
+ $('#copy').onclick=async()=>{const t=`You're invited to ${S.p.name}!\nWe start ${fmt(S.p.at)}.\n${DIRECT?'Join here: '+location.href.split('#')[0]+'#party-'+S.code.toLowerCase()+' (code '+S.code+').':'Open the party link and join with the code '+S.code+'.'} We'll decorate a tree, cook dinner and do Secret Santa.`;try{await navigator.clipboard.writeText(t);toast(DIRECT?'Invite copied, link included.':'Invite copied. Paste it with the link to this page.')}catch{openDlg(`<h3>Your invite</h3><textarea id="inv" readonly rows="6"></textarea><div class="end"><button class="go" data-x>Close</button></div>`);$('#inv').value=t;$('#inv').select()}};
+ $('#move').onclick=()=>{openDlg(`<h3>Change the time</h3><label>When everyone comes online<input type="datetime-local" id="nt"></label><div class="end"><button class="line" data-x>Cancel</button><button class="go" id="nts">Save time</button></div>`);$('#nt').value=loc(S.p.at);$('#nts').onclick=()=>{const v=new Date($('#nt').value).getTime();if(v){dlg.close();upd({at:v})}}};
+ const t=()=>{const s=Math.floor((num(S.p?.at)-Date.now())/1000),c=$('#count');if(!c)return;const d=Math.floor(s/86400),z=n=>String(n).padStart(2,'0');
+  c.textContent=s>0?(d?d+(d>1?' days ':' day '):'')+`${z(Math.floor(s%86400/3600))}:${z(Math.floor(s%3600/60))}:${z(s%60)}`:"It's time";
+  $('#lt').textContent=s>0?'The tree goes up in':S.p.max==1?'Ready when you are':'Everybody in';};this.t=t;t();tick=setInterval(t,1000)},
+ update(){this.t();$('#lw').textContent=fmt(S.p.at);$('#move').hidden=!host();
+ $('#socks').innerHTML=S.guests.map(g=>`<li>${sock(hue(g.id))}${esc(g.name)}<small>${g.id==me?'You':S.online?(S.online.has(g.id)?'Online':'Not here yet'):g.id==S.p.host?'Host':''}</small></li>`).join('')},
+ next:()=>({t:S.p.at>Date.now()?'Start early':'Bring in the tree',go(){const f=()=>upd({stage:'tree'});S.guests.length<2&&S.p.max>1?ask("It's just you so far",'You can start decorating now and friends can join as you go. If nobody else comes, you can still finish the night solo.','Start anyway',f):S.p.at>Date.now()&&S.p.max>1?ask('Start before the time?','Friends who arrive later can still join in.','Start now',f):f()}})};
+
+/* ---------- tree ---------- */
+let pick={k:'bauble',c:COL[0]},drag=null,lastC=0;
+const decor=()=>({tree:'green',garland:'curls',top:'burst',...S.bits.decor});
+const ornSvg=(o,mineToo)=>{const c=hex(o.c),k=ORN[o.k]?o.k:'bauble';return `<g class="o ${mineToo&&o.by==me?'me':''}" data-o="${esc(o.id)}" transform="translate(${num(o.x,300).toFixed(1)} ${num(o.y,300).toFixed(1)}) scale(1.15)">${ORN[k][1](c,(G(o.by)?.name||'?')[0].toUpperCase())}<title>${esc(real(o.by))}</title></g>`};
+const treeSvg=(mineToo)=>{const d=decor();return treeBase(d)+garland(d.garland)+S.orn.map(o=>ornSvg(o,mineToo)).join('')+`<g transform="${TOPPOS}">${(TOPS[d.top]||TOPS.burst)[1]}</g>`};
+const snap=(x,y)=>{y=Math.min(650,Math.max(100,y));const w=half(y);return [Math.min(300+w,Math.max(300-w,x)),y]};
+VIEW.tree={mount(r){r.innerHTML=`<div class="head"><h2>Trim the tree</h2><p>Choose a decoration, then tap the tree to hang it. Drag yours to move them.</p></div><div class="treeroom"><svg id="tree" class="lit" viewBox="0 -10 600 760" role="img" aria-label="The shared Christmas tree"><g id="tg"></g><g id="cg" pointer-events="none"></g></svg>
+ <div class="card"><h3 id="left"></h3><div class="kit" id="kinds" role="group" aria-label="Decoration"></div><div class="sws" id="cols" role="group" aria-label="Color">${COL.map((c,i)=>`<button class="sw" style="--c:${c}" data-c="${c}" aria-label="${CNAME[i]}"></button>`).join('')}</div>
+ <div class="row" style="margin-bottom:18px"><button class="go" id="hang">Hang it for me</button><button class="line" id="undo">Take down my last</button></div>
+ <h3>For the whole tree</h3><p class="hint">Anyone can change these, so agree on it.</p><label>Tree<select id="dtree">${Object.entries(TREES).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label><label>Garland<select id="dgarland">${Object.entries(GARS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label><label>Top<select id="dtop">${Object.entries(TOPS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label></div></div>`;
+ const kinds=()=>{$('#kinds').innerHTML=Object.entries(ORN).map(([k,v])=>`<button data-k="${k}" aria-label="${v[0]}" title="${v[0]}" aria-pressed="${k==pick.k}"><svg viewBox="-24 -24 48 48" ${pick.c=='#ffffff'?'style="background:#3f7663;border-radius:4px"':''}>${v[1](pick.c,(G(me)?.name||'?')[0].toUpperCase())}</svg></button>`).join('');$$('#kinds button').forEach(b=>b.onclick=()=>{pick.k=b.dataset.k;kinds();$(`#kinds [data-k=${pick.k}]`).focus()});$$('#cols button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==pick.c))};kinds();
+ $$('#cols button').forEach(b=>b.onclick=()=>{pick.c=b.dataset.c;kinds()});
+ const my=()=>S.orn.filter(o=>o.by==me).sort((a,b)=>num(a.t)-num(b.t));
+ const add=(x,y)=>{if(my().length>=8){toast('You have hung all eight. Take one down or drag one somewhere better.');return}[x,y]=snap(x,y);save(P('/ornaments/'+rid()),'set',{k:pick.k,c:pick.c,x:Math.round(x),y:Math.round(y),by:me,t:Date.now()})};
+ $('#hang').onclick=()=>{let b=[300,300],bd=-1;for(let i=0;i<30;i++){const y=130+Math.sqrt(Math.random())*500,x=300+(Math.random()*2-1)*half(y),d=Math.min(999,...S.orn.map(o=>Math.hypot(o.x-x,o.y-y)));if(d>bd){bd=d;b=[x,y]}}add(...b)};
+ $('#undo').onclick=()=>{const o=my().pop();o?save(P('/ornaments/'+o.id),'delete'):toast('None of yours are up yet.')};
+ for(const k of['tree','garland','top'])$('#d'+k).onchange=e=>save(P('/bits/decor'),'set',{...decor(),[k]:e.target.value});
+ const sv=$('#tree'),pt=e=>{const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(sv.getScreenCTM().inverse());return [q.x,q.y]};
+ sv.onpointerdown=e=>{const g=e.target.closest('.me'),[x,y]=pt(e);drag={id:g?.dataset.o,x,y,moved:false};sv.setPointerCapture(e.pointerId)};
+ sv.onpointermove=e=>{const[x,y]=pt(e);if(nr&&Date.now()-lastC>60){lastC=Date.now();nr.presence({c:[Math.round(x),Math.round(y)]}).catch(()=>{})}
+  if(drag&&Math.hypot(x-drag.x,y-drag.y)>6)drag.moved=true;if(drag?.id&&drag.moved){const[a,b]=snap(x,y);drag.to=[a,b];$(`[data-o="${CSS.escape(drag.id)}"]`,sv)?.setAttribute('transform',`translate(${a} ${b}) scale(1.3)`)}};
+ sv.onpointerup=e=>{const d=drag;drag=null;if(!d)return;if(d.id){if(d.to)save(P('/ornaments/'+d.id),'update',{x:Math.round(d.to[0]),y:Math.round(d.to[1])})}else if(!d.moved)add(d.x,d.y);draw()};
+ sv.onpointercancel=()=>{drag=null;draw()};sv.onpointerleave=()=>nr?.presence({c:null}).catch(()=>{})},
+ update(){const d=decor(),n=S.orn.filter(o=>o.by==me).length;$('#left').textContent=n<8?`${8-n} left for you to hang`:'All eight of yours are up';for(const k of['tree','garland','top'])if(document.activeElement!=$('#d'+k)||$('#d'+k).value!=d[k])$('#d'+k).value=d[k];if(!drag){const h=treeSvg(true);if(h!=this.h||!$('#tg').innerHTML){this.h=h;$('#tg').innerHTML=h}}cursors()},
+ next:()=>({t:'On to the kitchen',go(){const f=()=>{const crew=S.guests.map(g=>g.id);upd(S.p.crew?.length?{stage:'cook'}:{stage:'cook',crew})};const idle=S.guests.filter(g=>!S.orn.some(o=>o.by==g.id)).length;idle?ask('Is the tree finished?',`${idle} ${idle>1?'people have':'person has'} not hung anything yet.`,'It is, go cook',f):f()}})};
+function cursors(){const g=$('#cg');if(!g)return;g.innerHTML=S.peers.filter(p=>!p.sameTab&&Array.isArray(p.presence.c)&&G(p.by||p.presence.g)).map(p=>{const id=p.by||p.presence.g,n=esc(real(id));return `<g transform="translate(${num(p.presence.c[0])} ${num(p.presence.c[1])})"><path d="M0 0 5 20 10 13 19 13Z" fill="${hue(id)}" stroke="#f7eedb" stroke-width="2"/><text x="20" y="28" font-size="17" font-weight="700" fill="#f7eedb" stroke="#2b0f0c" stroke-width="4" paint-order="stroke">${n}</text></g>`}).join('')}
+
+/* ---------- kitchen ---------- */
+const tasks=()=>{const crew=(S.p.crew||[]).length?S.p.crew:[S.p.host],l=[];(S.p.dishes||[]).forEach((d,i)=>(DISH[d.k]||DISH.own)[2].forEach(([g,t],j)=>l.push({id:`d${i}-${j}`,d:i,j,g,t,n:d.n,who:crew[l.length%crew.length]})));return l};
+const lastReady=t=>t.j<3||[0,1,2].every(j=>S.done[`d${t.d}-${j}`]);
+const GN={chop:'Chop',stir:'Stir',pour:'Pour',bake:'Cook'};
+VIEW.cook={mount(r){r.innerHTML=`<div class="head"><h2 id="ch"></h2><p id="cp"></p><div class="prog"><i id="pg"></i></div></div><div class="card" id="jc" style="margin-bottom:20px"><h3 id="jh"></h3><ul class="jobs" id="jobs"></ul></div><div class="table" id="table"></div>`;
+ r.onclick=e=>{const b=e.target.closest('[data-t]');if(b&&S.stage=='cook'){const t=tasks().find(t=>t.id==b.dataset.t);t&&play(t)}}},
+ update(){const T=tasks(),n=T.filter(t=>S.done[t.id]).length,all=n==T.length;
+ $('#ch').textContent=all?'Dinner is served':'Cook together';$('#cp').textContent=all?'Every dish made it to the table. '+(S.guests.length>1?'Nicely done, all of you.':'Nicely done.'):`${n} of ${T.length} jobs done. Finish yours, then lend a hand with any that are waiting.`;$('#pg').style.width=100*n/T.length+'%';
+ const my=T.filter(t=>t.who==me),todo=my.filter(t=>!S.done[t.id]);$('#jc').hidden=all;
+ $('#jh').textContent=todo.length?'Your jobs':my.length?'Your jobs are done. Help with any dish below.':'You joined after the jobs were shared out. Help with any dish below.';
+ const h=todo.map(t=>`<li><span><b>${esc(t.t)}</b><small>${esc(t.n)}</small></span>${lastReady(t)?`<button class="go" data-t="${t.id}">${GN[t.g]}</button>`:'<small>Waiting for the prep</small>'}</li>`).join('');if($('#jobs')._h!=h){$('#jobs')._h=h;$('#jobs').innerHTML=h}
+ stoves()},
+ next:()=>({t:'Time for presents',go(){const T=tasks(),left=T.filter(t=>!S.done[t.id]).length,f=()=>{const ids=S.guests.map(g=>g.id);const go=()=>upd({stage:'gifts',...(S.p.ring?.length>1||S.p.ring?.length==ids.length?{}:{ring:shuffle(ids)})});ids.length<2&&S.p.max>1?ask('No one else yet?','With just you here, your Secret Santa card will be to yourself. To swap with a friend, wait for them to join.','Carry on solo',go):go()};left?ask('Leave the kitchen?',`${left} ${left>1?'jobs are':'job is'} still waiting.`,'Go to presents',f):f()}})};
+function stoves(){if(!$('#table'))return;const T=tasks(),doing={};S.peers.forEach(p=>{const id=p.by||p.presence.g;if(typeof p.presence.t=='string'&&!p.sameTab&&G(id))doing[p.presence.t]=id});
+ const h=(S.p.dishes||[]).map((d,i)=>{const s=T.filter(t=>t.d==i),dn=s.filter(t=>S.done[t.id]),fin=dn.length==s.length;return `<div class="dish ${fin?'':'raw'}">${art(d.k)}<h3>${esc(d.n)}</h3>${fin?starRow(Math.round(dn.reduce((a,t)=>a+num(S.done[t.id].s,1),0)/4)):''}<ul>${s.map(t=>{const z=S.done[t.id];return `<li><i class="tick ${z?'y':''}"></i><span>${esc(t.t)}<br><small>${z?esc(nm(z.by)):doing[t.id]?esc(nm(doing[t.id]))+' is on it now':esc(nm(t.who))}</small></span>${!z&&t.who!=me&&lastReady(t)&&!doing[t.id]?`<button class="line" data-t="${t.id}">Help</button>`:''}</li>`}).join('')}</ul></div>`}).join('');
+ if($('#table')._h!=h){$('#table')._h=h;$('#table').innerHTML=h}}
+
+/* four small kitchen games: each calls win(stars) */
+function play(t){let raf,over=false;nr?.presence({t:t.id}).catch(()=>{});
+ const how={chop:'Press Chop when the knife is over a dotted line.',stir:'Drag the spoon round and round. Steady wins: too fast and it splashes.',pour:'Hold Pour, and let go when you reach the line.',bake:'Press Take it out while the needle is in the golden part.'}[t.g];
+ openDlg(`<h3>${esc(t.t)}</h3><p>${how}</p><svg id="game" viewBox="0 0 400 240"></svg>${t.g=='stir'?'<p class="hint" style="margin:10px 0 0">On a keyboard, tap the right arrow key.</p>':`<button class="go" id="hit">${{chop:'Chop',pour:'Hold to pour',bake:'Take it out'}[t.g]}</button>`}<p id="gm" role="status" style="font-weight:700;margin:10px 0 0;min-height:1.5em"></p><div id="won"></div><div class="end"><button class="line" data-x id="gx">Stop for now</button></div>`,()=>{over=true;cancelAnimationFrame(raf);nr?.presence({t:null}).catch(()=>{});removeEventListener('keydown',key)});
+ const sv=$('#game'),say=m=>{const e=$('#gm');if(e)e.textContent=m},hit=$('#hit');let key=()=>{};
+ const win=async s=>{if(over)return;over=true;cancelAnimationFrame(raf);if(hit)hit.disabled=true;say(['','It will do. Rustic!','Lovely work.','Perfect!'][s]);$('#won').innerHTML=starRow(s);
+  const x=$('#gx');x.disabled=true;if(!S.done[t.id]&&!await save(P('/done/'+t.id),'set',{s,by:me})){over=false;}
+  if($('#gx')==x&&x){x.disabled=false;x.textContent='Back to the kitchen';x.className='go';x.focus()}};
+ const loop=f=>{let t0=performance.now();const g=n=>{if(over)return;f((n-t0)/1000);t0=n;raf=requestAnimationFrame(g)};raf=requestAnimationFrame(g)};
+ if(t.g=='chop'){const food=[[/onion/,'#d7a8c8','#b983a9'],[/potato/,'#e3bf74','#c79f52'],[/bread/,'#e8c48c','#cf9f5e'],[/beans/,'#5aa347','#3f8a34'],[/orange/,'#f07a28','#d1601a'],[/apple/,'#d8392f','#b3241b'],[/shapes|rolls/,'#f0d9ae','#d9bb84'],[/walls/,'#b8743a','#985a27'],[/hocolate/,'#6b3416','#4d2410']].find(f=>f[0].test(t.t))||[0,'#e8772e','#cc5f1c'],marks=[90,134,178,222,266,310],cut=new Set;let x=50,v=130,miss=0,down=0;
+  sv.innerHTML=`<rect x="24" y="96" width="352" height="116" rx="10" fill="#8c5a2e"/><rect x="24" y="200" width="352" height="12" rx="6" fill="#6d421d"/><path d="M58 152Q60 118 110 118H300Q346 124 350 152 346 180 300 186H110Q60 186 58 152Z" fill="${food[1]}"/><path d="M58 152H350Q346 180 300 186H110Q60 186 58 152Z" fill="${food[2]}"/>${marks.map((m,i)=>`<path id="mk${i}" d="M${m} 112V192" stroke="#f7eedb" stroke-width="3" stroke-dasharray="6 6"/>`).join('')}<g id="kn"><path d="M-4-90H10V-12Q10 6-4 22Z" fill="#dfe5e8" stroke="#8b979d" stroke-width="2"/><rect x="-6" y="-128" width="18" height="42" rx="6" fill="#43200e"/></g>`;
+  loop(dt=>{x+=v*dt;if(x>346){x=346;v=-v}if(x<54){x=54;v=-v}down=Math.max(0,down-dt*5);$('#kn').setAttribute('transform',`translate(${x} ${95+70*down})`)});
+  hit.onpointerdown=hit.onkeydown=e=>{if(over||e.type=='keydown'&&(e.repeat||e.key!=' '&&e.key!='Enter'))return;e.preventDefault();down=1;const i=marks.findIndex((m,i)=>!cut.has(i)&&Math.abs(m-x)<13);if(i<0){miss++;say('Just off the line. Wait for the next one.')}else{cut.add(i);const m=$('#mk'+i);m.setAttribute('stroke','#f6e9e2');m.setAttribute('stroke-width','6');m.removeAttribute('stroke-dasharray');say(`${6-cut.size} to go`);if(cut.size==6)win(miss<2?3:miss<6?2:1)}}}
+ if(t.g=='stir'){let a=null,turn=0,rot=0,spl=0,hot=0,lt=0;const need=Math.PI*2*6;
+  sv.innerHTML=`<circle cx="200" cy="120" r="108" fill="#b3261a"/><circle cx="200" cy="120" r="96" fill="#f3dcc0"/><g id="sw"><path d="M200 60A60 60 0 1 1 140 120 44 44 0 1 1 200 158" fill="none" stroke="#c98a45" stroke-width="13" stroke-linecap="round"/></g><circle id="rg" cx="200" cy="120" r="102" fill="none" stroke="#f7eedb" stroke-width="8" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 200 120)"/><g id="sp"><ellipse cx="0" cy="0" rx="17" ry="23" fill="#8c4d1f"/><path d="M0-16V-112" stroke="#8c4d1f" stroke-width="10" stroke-linecap="round"/></g>`;
+  sv.style.cursor='grab';const show=()=>{$('#sw').setAttribute('transform',`rotate(${rot*57.3} 200 120)`);$('#rg').setAttribute('stroke-dasharray',`${Math.min(100,100*turn/need)} 100`);$('#sp').setAttribute('transform',`translate(${200+58*Math.cos(rot)} ${120+58*Math.sin(rot)})`);if(turn>=need)win(Math.max(1,3-spl))};show();
+  sv.onpointerdown=e=>{sv.setPointerCapture(e.pointerId);a=null;sv.onpointermove(e,true)};sv.onpointermove=(e,s)=>{if(over||!(s||e.buttons))return;const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(sv.getScreenCTM().inverse()),b=Math.atan2(q.y-120,q.x-200),n=performance.now();if(a!==null){let d=b-a;d=Math.atan2(Math.sin(d),Math.cos(d));const sp=Math.abs(d)/Math.max(8,n-lt)*1000;hot=hot*.85+sp*.15;if(hot>19){spl++;hot=0;say('Splash! A little slower.')}turn+=Math.abs(d);rot=b}else rot=b;a=b;lt=n;show()};
+  key=e=>{if(e.key=='ArrowRight'&&!over){e.preventDefault();turn+=.8;rot+=.8;show()}};addEventListener('keydown',key)}
+ if(t.g=='pour'){let f=0,on=false;const goal=.55+Math.random()*.3,y=v=>206-150*v;
+  sv.innerHTML=`<g id="jug" transform="translate(96 40)"><path d="M0 0H60V60Q60 74 46 74H14Q0 74 0 60Z" fill="#b3261a"/><path d="M60 8 78-2 60 24Z" fill="#b3261a"/><path d="M0 14H-16V50H0" fill="none" stroke="#b3261a" stroke-width="9"/></g><rect id="st" x="186" y="56" width="10" height="0" fill="#f7eedb"/><path d="M146 46H254V194Q254 212 236 212H164Q146 212 146 194Z" fill="#dfe9ec" stroke="#9bb0b7" stroke-width="4"/><rect id="lq" x="149" width="102" fill="#fffaf0" stroke="#e6cfa4" stroke-width="2"/><path d="M136 ${y(goal)}H264" stroke="#b3261a" stroke-width="4"/><text x="272" y="${y(goal)+6}" font-size="17" font-weight="700" fill="#2b0f0c">Stop here</text>`;
+  const sh=()=>{$('#lq').setAttribute('y',y(f));$('#lq').setAttribute('height',150*f);$('#st').setAttribute('height',on?Math.max(0,y(f)-56):0);$('#jug').setAttribute('transform',on?'translate(112 8) rotate(28)':'translate(66 40)')};sh();
+  loop(dt=>{if(on){f=Math.min(1,f+dt*.36);if(f>=1){stop()}sh()}});
+  const stop=()=>{if(!on||over)return;on=false;sh();const d=f-goal;if(d<-.09){say('A little more.');return}const e=Math.abs(d);win(e<.03?3:e<.09?2:1)};
+  hit.onpointerdown=e=>{hit.setPointerCapture(e.pointerId);on=!over};hit.onpointerup=hit.onpointercancel=stop;hit.oncontextmenu=e=>e.preventDefault();hit.onkeydown=e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();on=!over}};hit.onkeyup=e=>{if(e.key==' '||e.key=='Enter')stop()}}
+ if(t.g=='bake'){let a=0,s=0;const g=.5+Math.random()*.32,ang=v=>Math.PI*(1+v),pt=(v,r)=>`${200+r*Math.cos(ang(v))} ${196+r*Math.sin(ang(v))}`,arc=(p,q,c)=>`<path d="M${pt(p,140)}A140 140 0 0 1 ${pt(q,140)}" fill="none" stroke="${c}" stroke-width="34"/>`;
+  sv.innerHTML=arc(0,1,'#f3dcc0')+arc(0,g-.09,'#f8ecd8')+arc(g+.09,1,'#5a2c14')+arc(g-.09,g+.09,'#e0a21b')+`<text x="44" y="226" font-size="17" fill="#2b0f0c">Raw</text><text x="318" y="226" font-size="17" fill="#2b0f0c">Burnt</text><g id="nd"><path d="M200 188 200 204 74 196Z" fill="#b3261a"/></g><circle cx="200" cy="196" r="15" fill="#43200e"/>`;
+  loop(dt=>{s+=dt*1.55;a=(1-Math.cos(s))/2;$('#nd').setAttribute('transform',`rotate(${a*180} 200 196)`)});
+  hit.onclick=()=>{const e=Math.abs(a-g);if(e>.24){say(a<g?'Still raw. Back in for a moment.':'Quick, that one nearly burnt. Try again.');return}win(e<.05?3:e<.12?2:1)}}}
+
+/* ---------- presents ---------- */
+const Q=[['feel',n=>`How does ${n} make you feel?`],['act',n=>`How does ${n} act toward you?`],['look',n=>`How do they look to you?`],['wish',n=>`What do you wish for them?`],['ten',n=>`How do you see them in 10 years?`]];
+const giftee=id=>{const r=S.p.ring||[],i=r.indexOf(id);return i<0?null:r[(i+1)%r.length]};
+const sealed=id=>S.cards[id]&&S.cards[id].to==giftee(id);
+const DIRECT=!!window.claude?.direct,pic=id=>window.partyPhoto?esc(window.partyPhoto(id)):'/_blob/'+id;
+const okId=s=>typeof s=='string'&&/^[\w-]{8,80}$/.test(s);
+let to=null,edit=false,D={};
+const dk=()=>`draft:${S.code}:${me}:${to}`;
+VIEW.gifts={mount(){to=undefined;edit=false},
+ update(){const g=giftee(me),r=$('#stage'),mode=!g?'out':sealed(me)&&!edit?'sealed':'write',k=g+mode;
+ if(this.k!=k||!r.firstChild){this.k=k;to=g;D=g?LS.get(dk())||(sealed(me)?{...S.cards[me]}:{}):{};
+  if(mode=='out')r.innerHTML=`<div class="head"><h2>Names are drawn</h2><p>You arrived after the draw. The host can draw again as long as nobody has sealed a card.</p></div>`;
+  else if(mode=='sealed'){r.innerHTML=`<div class="head"><h2>Wrapped and waiting</h2><p>${g==me?'Your present to yourself is under the tree.':`Your present for ${esc(real(g))} is under the tree. Keep it secret.`}</p></div>${present(hex(S.cards[me].color),false)}<div class="row" style="justify-content:center"><button class="line" id="again">Change what I wrote</button></div>`;$('#again').onclick=()=>{edit=true;draw()}}
+  else{const n=esc(real(g)),QQ=g==me?Q.map((q,i)=>[q[0],()=>['How do you feel about yourself this year?','How have you treated yourself?','How do you see yourself?','What do you wish for yourself?','Where do you see yourself in 10 years?'][i]]):Q;r.innerHTML=`<div class="head"><h2>${g==me?'A card to yourself':'You drew '+n}</h2><p>${g==me?'Be as kind as you would be to a friend.':"Write them a card. They won't know it was you until the end."}</p></div><form class="card letter" id="gift" autocomplete="off">${QQ.slice(0,3).map(q=>`<label>${q[1](n)}<textarea id="q-${q[0]}" maxlength="600" required></textarea></label>`).join('')}
+   <fieldset><legend style="font-size:18px">What color represents ${g==me?'you':'them'}?</legend><span class="hint">${g==me?'Your':'Their'} present is wrapped in it.</span><div class="sws">${[...COL,'#f07a28','#1c9a94','#5a2c14','#1b1b1b'].map(c=>`<button type="button" class="sw" style="--c:${c}" data-c="${c}" aria-label="${c}"></button>`).join('')}<input type="color" id="q-color" aria-label="Any other color" style="width:64px;height:44px"></div></fieldset>
+   ${QQ.slice(3).map(q=>`<label>${q[1](n)}<textarea id="q-${q[0]}" maxlength="600" required></textarea></label>`).join('')}<div id="pb"></div><button class="go" id="seal">Wrap it up</button><p class="err" id="ge" role="alert"></p></form>`;
+   Q.forEach(q=>{const e=$('#q-'+q[0]);e.value=D[q[0]]||'';e.oninput=()=>{D[q[0]]=e.value;LS.set(dk(),D)}});
+   const col=c=>{D.color=c;LS.set(dk(),D);$('#q-color').value=c;$$('#gift .sw').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==c))};col(hex(D.color,COL[0]));$$('#gift .sw').forEach(b=>b.onclick=()=>col(b.dataset.c));$('#q-color').oninput=e=>col(e.target.value);photoBox();
+   $('#gift').onsubmit=async e=>{e.preventDefault();if(this.up){$('#ge').textContent='Your photo is still uploading. One moment.';return}const miss=Q.find(q=>!(D[q[0]]||'').trim());if(miss){$('#ge').textContent='Answer every question before you wrap it.';$('#q-'+miss[0]).focus();return}
+    $('#seal').disabled=true;const c={to:g,color:D.color,photo:okId(D.photo)?D.photo:null,t:Date.now()};Q.forEach(q=>c[q[0]]=D[q[0]].trim());if(await save(P('/cards/'+me),'set',c)){edit=false;LS.del(dk());draw();scrollTo(0,0)}else if($('#seal'))$('#seal').disabled=false}}
+  r.insertAdjacentHTML('beforeend','<ul class="seals" id="seals"></ul>')}
+ $('#seals').innerHTML=(S.p.ring||[]).map(id=>`<li class="${sealed(id)?'y':''}">${esc(nm(id))} ${sealed(id)?(id==me?'have wrapped':'has wrapped'):(id==me?'are writing':'is writing')}</li>`).join('')+(host()&&!Object.keys(S.cards).length?'<li style="padding:0;border:0"><button class="txt" id="redraw">Draw names again</button></li>':'');
+ $('#redraw')&&($('#redraw').onclick=()=>ask('Draw names again?','Everyone gets a new person. Anything half written stays on their own screen only.','Draw again',()=>upd({ring:shuffle(S.guests.map(g=>g.id))})))},
+ next:()=>({t:'Unwrap the presents',go(){const ring=S.p.ring||[],ok=ring.filter(sealed),left=ring.length-ok.length;if(!ok.length){toast('Nobody has wrapped a present yet.');return}
+  const f=async()=>{if(await save(P('/bits/reveal'),'set',{order:shuffle(ok),i:0,ph:0}))upd({stage:'reveal'})};left?ask('Start without everyone?',`${left} ${left>1?'people are':'person is'} still writing, so ${left>1?'some friends':'someone'} won't get a present.`,'Start unwrapping',f):f()}})};
+function photoBox(){const b=$('#pb');if(!b)return;const n=esc(real(to));b.innerHTML=assets?`<label>${to==me?'Your favorite photo of the year':'Your favorite photo with them'} <small>(leave it out if you don't have one)</small><input type="file" id="ph" accept="image/*" style="display:block;margin-top:8px;max-width:100%"></label><img id="shot" alt="Your photo with ${n}" ${okId(D.photo)?`src="${pic(D.photo)}"`:'hidden'}><button type="button" class="line" id="pd" style="margin-bottom:16px" ${okId(D.photo)?'':'hidden'}>Take the photo out</button><p class="hint" id="pm" role="status"></p>`:'<p class="hint">Photos can only be added by people invited to this page as Editors. Your card works without one.</p>';
+ if(!assets)return;$('#pd').onclick=()=>{D.photo=null;LS.set(dk(),D);photoBox()};
+ $('#ph').onchange=async e=>{const f=e.target.files[0];if(!f)return;const v=VIEW.gifts,key=dk(),draft=D;v.up=true;$('#pm').textContent='Uploading…';
+  try{const bm=await createImageBitmap(f),k=Math.min(1,1600/Math.max(bm.width,bm.height)),c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);
+   const bl=await new Promise(r=>c.toBlob(r,'image/jpeg',.86)),u=await assets.upload(bl);draft.photo=u.id;LS.set(key,draft);v.up=false;if(D==draft){photoBox();$('#shot')&&($('#shot').src=u.url)}}
+  catch(er){v.up=false;if($('#pm'))$('#pm').textContent=er?.code?(er.code=='quota_or_state'?'This site has no room for more photos.':"The photo didn't upload. Try again."):"That file can't be read as a photo. Try a JPEG or PNG."}}}
+
+/* ---------- unwrap ---------- */
+const giftCard=(gid)=>{const c=S.cards[gid];if(!c)return '';const col=hex(c.color),n=esc(real(c.to)),A={feel:`How ${n} makes me feel`,act:`How ${n} acts toward me`,look:'How they look to me',wish:'What I wish for them',ten:'Where I see them in 10 years'};if(c.to==gid)Object.assign(A,{feel:'How I feel about myself this year',act:'How I have treated myself',look:'How I see myself',wish:'What I wish for myself',ten:'Where I see myself in 10 years'});
+ return `<article class="card gift" style="--c:${col};--t:${onCol(col)}"><div class="top"><h2>For ${n}</h2><p>Wrapped in the color that represents ${c.to==gid?'me':'them'}.</p></div><div class="body">${okId(c.photo)?`<img src="${pic(c.photo)}" alt="A favorite photo with ${n}">`:''}${Q.map(q=>`<dl style="margin:0"><dt>${A[q[0]]}</dt><dd>${esc(c[q[0]])}</dd></dl>`).join('')}</div></article>`};
+VIEW.reveal={mount(){this.k=null},
+ update(){const R=S.bits.reveal,r=$('#stage');if(!R?.order?.length)return;const i=Math.min(num(R.i),R.order.length-1),gid=R.order[i],c=S.cards[gid],ph=num(R.ph),mineP=c?.to==me,k=JSON.stringify([i,ph,gid,mineP,host(),!!c]);if(k==this.k)return;const same=this.k&&JSON.parse(this.k)[0]==i;this.k=k;if(!c){r.innerHTML='<p class="head">Finding the present…</p>';return}
+ const can=mineP||host(),n=esc(real(c.to)),go=p=>save(P('/bits/reveal'),'update',{ph:p,i});
+ r.innerHTML=(ph==0?`<div class="head"><p>Present ${i+1} of ${R.order.length}</p><h2>${mineP?'This one is yours':`This one is for ${n}`}</h2></div>${present(hex(c.color),false)}`:giftCard(gid)+`<div class="from">${ph==1?`<p style="margin:auto auto 12px;font-size:18px">${gid==c.to?'One more surprise.':mineP?'Who do you think wrote it? Guess out loud.':`${n} is guessing who wrote it.`}</p>`:`<p style="margin:auto">${mineP?'Your':n+"'s"} Secret Santa was</p><h2>${esc(gid==me?(c.to==me?'you, all along':'you, '+real(gid)):real(gid))}</h2>`}</div>`)+
+ `<div class="row" style="justify-content:center">${can&&ph<2?`<button id="ro" style="font-size:19px;padding:13px 28px">${ph?'Reveal Secret Santa':mineP?'Open your present':`Open it for ${n}`}</button>`:!can&&ph==0?`<p>Waiting for ${n} to open it.</p>`:''}</div>`;
+ $('#ro')&&($('#ro').onclick=async e=>{e.target.disabled=true;if(!await go(ph+1)&&$('#ro'))$('#ro').disabled=false});if(!(same&&ph==2))scrollTo(0,0);else $('.from').scrollIntoView({block:'center',behavior:'smooth'})},
+ next(){const R=S.bits.reveal;if(!R)return null;const last=num(R.i)>=R.order.length-1;if(num(R.ph)<2)return null;return last?{t:'Finish the night',go:()=>upd({stage:'end'})}:{t:'Next present',go:()=>save(P('/bits/reveal'),'update',{i:num(VIEW.reveal&&S.bits.reveal.i)+1,ph:0})}}};
+
+/* ---------- keepsake ---------- */
+VIEW.end={mount(){this.k=null},update(){const k=JSON.stringify([S.orn,S.bits,Object.keys(S.cards),S.guests.map(g=>g.name),Object.keys(S.done).length]);if(k==this.k)return;this.k=k;const order=(S.bits.reveal?.order||[]).filter(id=>S.cards[id]);
+ $('#stage').innerHTML=`<div class="head"><h2>Merry Christmas${S.guests.length>1?', all of you':''}</h2><p>${esc(S.guests.map(g=>g.name).join(', '))}</p></div><div class="keep"><svg id="tree" class="lit" viewBox="0 -10 600 760" role="img" aria-label="The tree you decorated together">${treeSvg(false)}</svg><div><h3>The dinner you cooked</h3><div class="feast">${(S.p.dishes||[]).filter((d,i)=>[0,1,2,3].every(j=>S.done[`d${i}-${j}`])).map(d=>`<div>${art(d.k)}${esc(d.n)}</div>`).join('')||'<p>Dinner stayed in the kitchen this year.</p>'}</div><h3 style="margin-top:30px">The presents</h3><p>Open any card again, whenever you like. This page keeps them.</p><div class="pile">${order.map(id=>{const c=hex(S.cards[id].color);return `<button data-g="${esc(id)}" style="--c:${c};--t:${onCol(c)}">For ${esc(real(S.cards[id].to))}<br><small style="font-weight:400">from ${esc(real(id))}</small></button>`}).join('')}</div></div></div>`;
+ $$('.pile button').forEach(b=>b.onclick=()=>{openDlg(giftCard(b.dataset.g)+'<div class="end"><button class="go" data-x>Close</button></div>')})}};
+
+document.addEventListener('error',e=>{if(e.target.matches?.('.gift img')){const n=document.createElement('p');n.textContent="The photo can't be shown here.";e.target.replaceWith(n)}},true);
+/* ---------- candles on the setup tree ---------- */
+const halo=n=>'M'+Array.from({length:n*2},(_,i)=>{const a=i*Math.PI/n,d=i%2?9.5:18+5*Math.sin(i*2.7)+3*Math.sin(i*1.3);return (Math.cos(a)*d).toFixed(1)+' '+(Math.sin(a)*d).toFixed(1)}).join('L')+'Z';
+$('#pine').innerHTML='<image href="half-tree.webp" x="-80" width="400" height="760"/>'+[[268,150],[284,262],[212,300],[262,398],[176,420],[222,482],[284,506],[118,520],[166,562],[238,580],[62,612],[284,622],[196,640],[118,632]].map(([x,y],i)=>`<g transform="translate(${x} ${y}) scale(${1.15+(i%3)*.12})"><path d="${halo(19)}" transform="translate(0 -11)" fill="#f7eedb"/><path d="M-3.5-3H3.5V17H-3.5Z" fill="#f7eedb"/><path d="M-3.5 3 3.5-1V3L-3.5 7ZM-3.5 11 3.5 7V11L-3.5 15Z" fill="#b3261a"/><path d="M-3.5 15H3.5V19H10V21.5H-10V19H-3.5Z" fill="#1c1a24"/><path d="M.5-20Q4-13 2-7 0-4-2-7-4-12 .5-20Z" fill="#b3261a"/></g>`).join('')+[[236,340],[140,470],[250,450],[90,570],[196,530],[140,596],[232,220]].map(([x,y],i)=>`<path transform="translate(${x} ${y}) rotate(${i%2?24:-20}) scale(.8)" d="M0 0Q6 16 14 10T10 0Q8 14 24 12T20 2Q20 16 36 13T32 4Q36 16 50 10" fill="none" stroke="#14100f" stroke-width="1.6" stroke-linecap="round"/>`).join('');
+/* ---------- start ---------- */
+mine();
+const fromHash=()=>{const m=/^#party-([a-z]{4})$/i.exec(location.hash);if(!m||m[1].toUpperCase()==S.code)return;const c=m[1].toUpperCase();celebrate();$('#code').value=c;ready.then(ok=>ok&&tryEnter(c))};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
+</body></html>
