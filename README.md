@@ -41,3 +41,6 @@ Browsers talk directly to each other (WebRTC). The free public [PeerJS](https://
 
 Idea and direction by the site's owner. Code and artwork made with Claude, an AI by Anthropic.
 Fonts: Pinyon Script and Inter Tight, SIL Open Font License 1.1. PeerJS: MIT License.
+
+
+https://manasamkoratagere-bit.github.io/christmas-long-distance/
